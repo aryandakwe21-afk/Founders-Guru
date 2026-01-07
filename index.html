@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Founders Guru</title>
+    <!-- Google Fonts - Inter for a professional look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'], // Apply Inter as the default sans-serif font
+            },
+            colors: {
+              // Primary and Accent
+              primary: '#0A68CD',        // Deep, rich blue
+              'primary-dark': '#074C9A',  // Even deeper blue for contrast
+              'primary-light': '#E0F2FF', // Very light blue for subtle backgrounds
+              secondary: '#28A745',      // Vibrant green for success/secondary actions
+              'secondary-dark': '#1F8735', // Darker green for contrast (NEW)
+              accent: '#DC3545',         // Red for errors/danger
+              
+              // Custom colors for the new professional theme
+              'header-bg-start': '#0A68CD', // Primary blue for professional gradient start
+              'header-bg-end': '#074C9A',   // Darker primary blue for gradient end
+              'card-bg': '#FFFFFF',         // Pure white for feature cards and main content areas
+              
+              // New soft background gradient for the global background
+              'gradient-start': '#F8F9FA', // Very light gray-blue
+              'gradient-end': '#EFF5F9',   // Slightly deeper light gray-blue
+              
+              // Text colors for contrast on light backgrounds
+              'text-primary': '#212529',   // Very dark gray for main text
+              'text-secondary': '#495057', // Muted dark gray for descriptions/less prominent text
+              'text-muted': '#6C757D',     // Medium gray for very subtle text
+              
+              // Icon background colors (vibrant and distinct)
+              'icon-advisor-bg': '#800080',   // Deep Purple
+              'icon-org-bg': '#008080',       // Teal
+              'icon-plan-bg': '#FFD700',      // Gold
+              'icon-settings-bg': '#4682B4',  // Steel Blue
+              'icon-idea-bg': '#FF4500',      // Orange Red
+              'icon-market-bg': '#3CB371',    // Medium Sea Green
+              'icon-pitch-bg': '#4169E1',     // Royal Blue
+            }
+          }
+        },
+        plugins: [
+          require('@tailwindcss/typography'), // Add typography plugin
+        ],
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0"
+  }
+}
+</script>
+</head>
+<body class="bg-gradient-to-br from-gradient-start to-gradient-end text-text-primary flex flex-col min-h-screen font-sans antialiased">
+    <div id="root" class="flex-grow flex flex-col"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

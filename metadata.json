@@ -1,0 +1,5 @@
+{
+  "name": "Founders Guru",
+  "description": "Founders Guru is an application designed to assist entrepreneurs with various aspects of their startup journey, including idea generation, market research, and pitch deck content creation, powered by Google Gemini API.",
+  "requestFramePermissions": []
+}
